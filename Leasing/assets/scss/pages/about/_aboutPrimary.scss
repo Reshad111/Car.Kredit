@@ -1,0 +1,353 @@
+#about {
+  background-color: $bgPrimary;
+  .aboutSec {
+    .homeHeader {
+      padding: 8px 0;
+      .container {
+        .btn {
+          display: none;
+        }
+
+        @media only screen and (max-width: 991px) {
+          .btn {
+            display: block;
+          }
+        }
+        .offcanvas {
+          background-color: $bgPrimary;
+          height: 280px;
+          .offcanvas-header {
+            background-color: $bgPrimary;
+          }
+          .offcanvas-body {
+            background-color: $bgPrimary;
+            font-family: $primaryFont;
+            padding: 20px 60px;
+
+            .burgerNav {
+              ul {
+                display: flex;
+                flex-direction: column;
+                li {
+                  padding: 5px 0;
+
+                  a {
+                    text-decoration: none;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 20.13px;
+                    letter-spacing: -0.02em;
+                    text-decoration: none;
+                    color: #cccccc;
+                  }
+                  .homePageLink {
+                    background: linear-gradient(
+                      91.36deg,
+                      #ffffff 0.47%,
+                      #90a5ff 99.42%
+                    );
+                    background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 22.64px;
+                    letter-spacing: 0.04em;
+                  }
+                }
+                .canvasLi {
+                  border-bottom: 0.5px solid gray;
+                }
+              }
+            }
+          }
+        }
+        .header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          .headerNav {
+            ul {
+              width: 100%;
+              display: flex;
+              gap: 30px;
+              li {
+                a {
+                  font-family: $primaryFont;
+                  font-size: 16px;
+                  font-weight: 400;
+                  line-height: 20.13px;
+                  letter-spacing: -0.02em;
+                  text-decoration: none;
+                  color: #cccccc;
+                }
+                .homePageLink {
+                  background: linear-gradient(
+                    91.36deg,
+                    #ffffff 0.47%,
+                    #90a5ff 99.42%
+                  );
+                  background-clip: text;
+                  -webkit-text-fill-color: transparent;
+                  font-size: 18px;
+                  font-weight: 700;
+                  line-height: 22.64px;
+                  letter-spacing: 0.04em;
+                }
+                .homePageLink::after {
+                  content: "";
+                  display: block;
+                  height: 6px;
+                  width: 6px;
+                  background: linear-gradient(
+                    91.36deg,
+                    #ffffff 0.47%,
+                    #90a5ff 99.42%
+                  );
+                  position: relative;
+                  top: 6px;
+                  left: 52.89px;
+                  gap: 0px;
+                  opacity: 0px;
+                  border-radius: 50%;
+                }
+              }
+            }
+          }
+        }
+        @media only screen and (max-width: 991px) {
+          .header {
+            display: none;
+          }
+        }
+      }
+    }
+    .aboutHero {
+      padding-bottom: 30px;
+      .container {
+        .aboutSec {
+          .heroTitleElement {
+            position: relative;
+            .heroTitle {
+              position: absolute;
+              padding-bottom: 10px;
+              font-family: $primaryFont;
+              font-size: 35px;
+              font-weight: 700;
+              letter-spacing: -0.02em;
+              left: 75%;
+              top: 20px;
+              z-index: 3;
+              background: var(--Color-back-grid, rgba(204, 226, 255, 1));
+              background-clip: text;
+              -webkit-text-fill-color: transparent;
+              @media only screen and (max-width: 1200px) {
+                font-size: 30px;
+                left: 700px;
+              }
+              @media only screen and (max-width: 991px) {
+                font-size: 20px;
+                left: 530px;
+                top: 10px;
+              }
+              @media only screen and (max-width: 767px) {
+                font-size: 15px;
+                left: 390px;
+              }
+              @media only screen and (max-width: 531px) {
+                left: 75%;
+              }
+              @media only screen and (max-width: 471px) {
+                left: 75%;
+                font-size: 13px;
+              }
+              @media only screen and (max-width: 412px) {
+                font-size: 10px;
+                font-weight: 400;
+              }
+              @media only screen and (max-width: 412px) {
+                font-size: 8px;
+                font-weight: 300;
+              }
+            }
+          }
+          .heroImg {
+            position: relative;
+            .mainImg {
+              width: 100%;
+            }
+            .heroBody {
+              position: absolute;
+              bottom: 50px;
+              left: 50px;
+              font-family: $primaryFont;
+              font-size: 30px;
+              font-weight: 500;
+              line-height: 48px;
+              letter-spacing: 0.01em;
+              background: rgba(255, 255, 255, 1);
+              background-clip: text;
+              -webkit-text-fill-color: transparent;
+              @media only screen and (max-width: 1200px) {
+                font-size: 28px;
+                line-height: 38px;
+              }
+              @media only screen and (max-width: 991px) {
+                font-size: 20px;
+                line-height: 28px;
+              }
+              @media only screen and (max-width: 767px) {
+                font-size: 15px;
+                line-height: 18px;
+                bottom: 20px;
+                left: 20px;
+              }
+              @media only screen and (max-width: 412px) {
+                font-size: 13px;
+                line-height: 15px;
+                font-weight: 400;
+              }
+            }
+          }
+        }
+      }
+    }
+    .aboutInfoSec {
+      margin: 0 auto;
+      max-width: 1320px;
+      padding: 30px 0;
+      background: linear-gradient(91.36deg, #ffffff 0.47%, #a7d3ff 99.42%);
+      .container {
+        .aboutInfo {
+          .infoTitle {
+            font-family: $primaryFont;
+            font-size: 19px;
+            font-weight: 500;
+            line-height: 36px;
+            letter-spacing: 0.01em;
+            background: linear-gradient(
+              102.21deg,
+              #11204b 14.86%,
+              #133c8a 96.37%
+            );
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+          }
+        }
+      }
+    }
+    .aboutCardSec {
+      margin: 0 auto;
+      max-width: 1320px;
+      padding: 50px 0;
+      background: linear-gradient(91.36deg, #a7d3ff 0.47%, #ffffff 99.42%);
+      .container {
+        .aboutCards {
+          display: flex;
+          justify-content: space-between;
+          @media only screen and (max-width: 1200px) {
+            gap: 30px;
+          }
+          @media only screen and (max-width: 991px) {
+            flex-direction: column;
+            align-items: center;
+          }
+          .card1 {
+            top: 32px;
+            left: 43px;
+            height: 350px;
+            width: 360px;
+            padding: 30px;
+            border-radius: 36px;
+            border: 1px solid white;
+            background: linear-gradient(
+              102.21deg,
+              #11204b 14.86%,
+              #133c8a 96.37%
+            );
+            border: 12px solid #bcdbfc;
+            box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+            @media only screen and (max-width: 1200px) {
+              width: 400px !important;
+              height: 420px;
+            }
+            .cardTitle {
+              font-family: $primaryFont;
+              font-size: 28px;
+              font-weight: 700;
+              line-height: 35.22px;
+              background: linear-gradient(
+                91.36deg,
+                #a7d3ff 0.47%,
+                #ffffff 99.42%
+              );
+              background-clip: text;
+              -webkit-text-fill-color: transparent;
+            }
+            .cardBody {
+              display: flex;
+              align-items: center;
+              height: 100%;
+              font-family: $primaryFont;
+              font-size: 18px;
+              font-weight: 500;
+              line-height: 22px;
+              background: linear-gradient(
+                91.36deg,
+                #a7d3ff 0.47%,
+                #ffffff 99.42%
+              );
+              background-clip: text;
+              -webkit-text-fill-color: transparent;
+            }
+          }
+        }
+      }
+    }
+    .futureSec {
+      margin: 0 auto;
+      max-width: 1320px;
+      padding: 50px 0;
+      background: linear-gradient(91.36deg, #a7d3ff 0.47%, #ffffff 99.42%);
+      .container {
+        .futureMainSec {
+          display: flex;
+          flex-direction: column;
+          gap: 30px;
+          .titleFuture {
+            padding: 10px;
+            font-family: $primaryFont;
+            font-size: 42px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            background: linear-gradient(
+              102.21deg,
+              #11204b 14.86%,
+              #133c8a 96.37%
+            );
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+          }
+          .futureBody {
+            font-family: $primaryFont;
+            font-size: 20px;
+            font-weight: 500;
+            line-height: 36px;
+            letter-spacing: -0.02em;
+            background: linear-gradient(
+              106.64deg,
+              #11204b -2.15%,
+              #133c8a 95.9%
+            );
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+          }
+          .futureImg {
+            img {
+              border-radius: 30px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

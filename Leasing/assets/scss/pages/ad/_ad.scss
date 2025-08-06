@@ -1,0 +1,225 @@
+#advertising {
+  background-color: $bgPrimary;
+  .advertisingSec {
+    .homeHeader {
+      padding: 8px 0;
+      .container {
+        .btn {
+          display: none;
+        }
+
+        @media only screen and (max-width: 991px) {
+          .btn {
+            display: block;
+          }
+        }
+        .offcanvas {
+          background-color: $bgPrimary;
+          height: 280px;
+          .offcanvas-header {
+            background-color: $bgPrimary;
+          }
+          .offcanvas-body {
+            background-color: $bgPrimary;
+            font-family: $primaryFont;
+            padding: 20px 60px;
+
+            .burgerNav {
+              ul {
+                display: flex;
+                flex-direction: column;
+                li {
+                  padding: 5px 0;
+
+                  a {
+                    text-decoration: none;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 20.13px;
+                    letter-spacing: -0.02em;
+                    text-decoration: none;
+                    color: #cccccc;
+                  }
+                  .homePageLink {
+                    background: linear-gradient(
+                      91.36deg,
+                      #ffffff 0.47%,
+                      #90a5ff 99.42%
+                    );
+                    background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 22.64px;
+                    letter-spacing: 0.04em;
+                  }
+                }
+                .canvasLi {
+                  border-bottom: 0.5px solid gray;
+                }
+              }
+            }
+          }
+        }
+        .header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          .headerNav {
+            ul {
+              width: 100%;
+              display: flex;
+              gap: 30px;
+              li {
+                a {
+                  font-family: $primaryFont;
+                  font-size: 16px;
+                  font-weight: 400;
+                  line-height: 20.13px;
+                  letter-spacing: -0.02em;
+                  text-decoration: none;
+                  color: #cccccc;
+                }
+                .homePageLink {
+                  background: linear-gradient(
+                    91.36deg,
+                    #ffffff 0.47%,
+                    #90a5ff 99.42%
+                  );
+                  background-clip: text;
+                  -webkit-text-fill-color: transparent;
+                  font-size: 18px;
+                  font-weight: 700;
+                  line-height: 22.64px;
+                  letter-spacing: 0.04em;
+                }
+                .homePageLink::after {
+                  content: "";
+                  display: block;
+                  height: 6px;
+                  width: 6px;
+                  background: linear-gradient(
+                    91.36deg,
+                    #ffffff 0.47%,
+                    #90a5ff 99.42%
+                  );
+                  position: relative;
+                  top: 6px;
+                  left: 30px;
+                  gap: 0px;
+                  opacity: 0px;
+                  border-radius: 50%;
+                }
+              }
+            }
+          }
+        }
+        @media only screen and (max-width: 991px) {
+          .header {
+            display: none;
+          }
+        }
+      }
+    }
+    .advertisingSecMain {
+      .container {
+        .advertisingMain {
+          .adTitle {
+            padding: 30px 0;
+            font-family: $primaryFont;
+            font-size: 42px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            background: linear-gradient(
+              91.36deg,
+              #ffffff 0.47%,
+              #90a5ff 99.42%
+            );
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+          }
+          .salesAd {
+            display: flex;
+            .row {
+              @media only screen and (max-width: 991px){
+                  flex-direction: column;
+                }
+              .col-lg-6 {
+                width: 50% !important;
+                margin-bottom: 60px;
+                display: flex;
+                flex-wrap: wrap;
+                
+                .salesCard {
+                  .salesImg {
+                    position: relative;
+                    &:hover {
+                      cursor: pointer;
+                    }
+                    img {
+                      border-radius: 32px;
+                      width: 480px !important;
+                      height: 267px !important;
+                      @media only screen and (max-width: 501px){
+                        width: 400px !important;
+                        height: 200px !important;
+                      } 
+                      @media only screen and (max-width: 427px){
+                        width: 350px !important;
+                        height: 170px !important;
+                      } 
+                    }
+                    .blur {
+                      position: absolute;
+                      top: 2px;
+                      left: 0;
+                      border-radius: 0 0 32px 32px;
+                    }
+
+                    .cardBody {
+                      position: absolute;
+                      width: 80%;
+                      font-family: $primaryFont;
+                      font-size: 18px;
+                      font-weight: 400;
+                      line-height: 22px;
+                      letter-spacing: 0.02em;
+                      color: white;
+                      padding: 0 30px;
+                      bottom: 10%;
+                      transition: all 1s ease-in-out;
+                      @media only screen and (max-width: 501px){
+                        line-height: 15px;
+                        font-size: 13px;
+                      }
+                    }
+
+                    .cardTitle {
+                      position: absolute;
+                      width: 90%;
+                      font-family: $primaryFont;
+                      font-size: 28px;
+                      font-weight: 700;
+                      letter-spacing: 0.02em;
+                      color: white;
+                      margin-bottom: 15px;
+                      padding: 0 30px;
+                      bottom: 35%;
+                      left: 0;
+                      text-decoration: none;
+                      @media only screen and (max-width: 501px){
+                        bottom: 40%;
+                        font-weight: 600;
+                        font-size: 20px;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

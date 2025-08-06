@@ -1,0 +1,2435 @@
+@charset "UTF-8";
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+@import url("https://fonts.cdnfonts.com/css/samsung-sharp-sans");
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+#home {
+  background-color: #020C2A;
+}
+#home .homeSec .homeHeader {
+  padding: 8px 0;
+}
+#home .homeSec .homeHeader .container .btn {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  #home .homeSec .homeHeader .container .btn {
+    display: block;
+  }
+}
+#home .homeSec .homeHeader .container .offcanvas {
+  background-color: #020C2A;
+  height: 280px;
+}
+#home .homeSec .homeHeader .container .offcanvas .offcanvas-header {
+  background-color: #020C2A;
+}
+#home .homeSec .homeHeader .container .offcanvas .offcanvas-body {
+  background-color: #020C2A;
+  font-family: Samsung Sharp Sans;
+  padding: 20px 60px;
+}
+#home .homeSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul {
+  display: flex;
+  flex-direction: column;
+}
+#home .homeSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li {
+  padding: 5px 0;
+}
+#home .homeSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#home .homeSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#home .homeSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul .canvasLi {
+  border-bottom: 0.5px solid gray;
+}
+#home .homeSec .homeHeader .container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#home .homeSec .homeHeader .container .header .headerNav ul {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+#home .homeSec .homeHeader .container .header .headerNav ul li a {
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#home .homeSec .homeHeader .container .header .headerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#home .homeSec .homeHeader .container .header .headerNav ul li .homePageLink::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 6px;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  position: relative;
+  top: 6px;
+  left: 52.89px;
+  gap: 0px;
+  opacity: 0px;
+  border-radius: 50%;
+}
+@media only screen and (max-width: 991px) {
+  #home .homeSec .homeHeader .container .header {
+    display: none;
+  }
+}
+#home .homeSec .heroBanner {
+  padding-bottom: 80px;
+}
+#home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-indicators .sliderBtn {
+  width: 8px !important;
+  height: 8px !important;
+  border-top: 2px !important;
+  border-bottom: 2px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+}
+#home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .heroTitle {
+  z-index: 700;
+  font-family: Samsung Sharp Sans;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 60.38px;
+  letter-spacing: -0.02em;
+  position: absolute;
+  color: white;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+@media only screen and (max-width: 1200px) {
+  #home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .heroTitle {
+    font-size: 35px;
+    margin-top: 0px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  #home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .heroTitle {
+    font-size: 25px;
+    margin-top: -10px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  #home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .heroTitle {
+    font-size: 20px;
+    margin-top: -20px;
+  }
+}
+@media only screen and (max-width: 487px) {
+  #home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .heroTitle {
+    font-size: 15px;
+    font-weight: 600;
+    margin-left: 0;
+  }
+}
+#home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .carousel-caption {
+  left: 2% !important;
+  right: 8% !important;
+}
+#home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .carousel-caption .heroInfo {
+  font-family: Samsung Sharp Sans;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 25px;
+  letter-spacing: 0.01em;
+  text-align: left;
+  opacity: 1;
+  margin-bottom: 30px;
+}
+@media only screen and (max-width: 1200px) {
+  #home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .carousel-caption .heroInfo {
+    font-size: 25px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  #home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .carousel-caption .heroInfo {
+    font-size: 18px;
+    margin-bottom: 0;
+    font-weight: 400;
+  }
+}
+@media only screen and (max-width: 767px) {
+  #home .homeSec .heroBanner .container .heroSec #carouselExampleCaptions .carousel-inner .carousel-item .carousel-caption .heroInfo {
+    font-size: 10px;
+  }
+}
+@keyframes textSwitch {
+  0%, 45% {
+    opacity: 1;
+    visibility: visible;
+  }
+  50%, 100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes textSwitchReverse {
+  0%, 45% {
+    opacity: 0;
+    visibility: hidden;
+  }
+  50%, 100% {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+#home .homeSec .heroBanner .container .heroSec .heroInfo .img {
+  position: relative;
+  background: linear-gradient(90deg, rgba(49, 76, 247, 0.116) 0%, rgba(82, 142, 255, 0.29) 100%);
+  border-width: 0px, 1px, 1px, 1px;
+  border-style: solid;
+  border-color: rgba(246, 249, 255, 0.05);
+  -webkit-backdrop-filter: blur(10.5px);
+          backdrop-filter: blur(10.5px);
+  top: 25px;
+  gap: 0px;
+  border-radius: 0px 0px 36px 36px;
+  border: 0px 1px 1px 1px;
+  opacity: 0px;
+  padding: 50px 0 !important;
+}
+#home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo {
+  position: absolute;
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1s ease-in-out, visibility 0s linear 1s;
+  top: 10px;
+  left: 0;
+  gap: 0px;
+  opacity: 0px;
+  padding: 20px 40px;
+}
+@media only screen and (max-width: 1200px) {
+  #home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo {
+    font-size: 25px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  #home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo {
+    font-size: 20px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  #home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo {
+    font-size: 15px;
+  }
+}
+#home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo .specialText {
+  font-size: 29px;
+  font-weight: 700;
+  text-align: left;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media only screen and (max-width: 1200px) {
+  #home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo .specialText {
+    font-size: 30px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  #home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo .specialText {
+    font-size: 25px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  #home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo .specialText {
+    font-size: 20px;
+  }
+}
+#home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo:nth-child(1) {
+  animation: textSwitch 6s infinite;
+}
+#home .homeSec .heroBanner .container .heroSec .heroInfo .img .imgInfo:nth-child(2) {
+  animation: textSwitchReverse 6s infinite;
+}
+
+.aboutSec {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.productSec {
+  margin: 0 auto;
+  max-width: 1320px;
+  background: linear-gradient(91.36deg, #a7d3ff 0.47%, #ffffff 99.42%);
+  padding: 50px 0;
+}
+.productSec .container .proSec .proTitle {
+  font-family: Samsung Sharp Sans;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 71.22px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.productSec .container .proSec .allProduct .shadowCardTogether {
+  height: 310px;
+  display: flex;
+  -moz-column-gap: 40px;
+       column-gap: 40px;
+  justify-content: center;
+}
+.productSec .container .proSec .allProduct .shadowCardTogether .proCard {
+  position: relative;
+  padding: 10px 25px 30px 25px;
+  width: 400px;
+  height: 280px;
+  border-radius: 40px 20px 40px 20px;
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+  transition: all 1s;
+  transform: skewX(-3deg);
+}
+.productSec .container .proSec .allProduct .shadowCardTogether .proCard:hover {
+  background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+  height: 290px;
+  transition: all 1s;
+  transform: skewX(5deg);
+}
+.productSec .container .proSec .allProduct .shadowCardTogether .proCard .cardBody {
+  position: relative;
+}
+.productSec .container .proSec .allProduct .shadowCardTogether .proCard .cardBody .imgCard img {
+  position: absolute;
+  top: -5%;
+  left: -7%;
+  width: 35%;
+}
+.productSec .container .proSec .allProduct .shadowCardTogether .proCard .cardBody .imgCard .relativeİmg {
+  top: -5%;
+  left: -7%;
+}
+.productSec .container .proSec .allProduct .shadowCardTogether .proCard .cardBody .imgCard .cardTitle {
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 37.11px;
+  text-align: left;
+  position: absolute;
+  top: 36px;
+  left: 80px;
+}
+.productSec .container .proSec .allProduct .shadowCardTogether .proCard .cardBody .cardText {
+  position: absolute;
+  left: 0;
+  top: 100px;
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22.68px;
+  margin-bottom: 20px;
+}
+
+.adSec {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #a7d3ff 99.42%);
+  padding: 120px 0 40px 0;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+.adSec .addCards {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 30px;
+  position: relative;
+}
+@media only screen and (max-width: 991px) {
+  .adSec .addCards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.adSec .addCards .cardUnicorn {
+  background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+  position: relative;
+  width: 450px;
+  height: 250px;
+  border-radius: 20px;
+  border-color: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+}
+@media only screen and (max-width: 487px) {
+  .adSec .addCards .cardUnicorn {
+    width: 100%;
+  }
+}
+.adSec .addCards .cardUnicorn .cardBody {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 30px 20px;
+  font-family: Samsung Sharp Sans;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.adSec .addCards .cardUnicorn .cardBody .uniBody {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 25px;
+}
+.adSec .addCards .cardUnicorn .cardBody .uniTitle {
+  font-size: 28px;
+  font-weight: 700;
+}
+@media only screen and (max-width: 991px) {
+  .adSec .addCards #unicornImg {
+    align-self: flex-start;
+  }
+}
+.adSec .addCards #unicornImg .cardImg {
+  position: absolute;
+  left: -2px;
+  top: -100px;
+}
+@media only screen and (max-width: 991px) {
+  .adSec .addCards #unicornImg .cardImg {
+    display: none;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .adSec .addCards #unicornImg2 {
+    align-self: flex-end;
+  }
+}
+.adSec .addCards #unicornImg2 .cardImg {
+  position: absolute;
+  left: 115px;
+  top: -100px;
+}
+@media only screen and (max-width: 991px) {
+  .adSec .addCards #unicornImg2 .cardImg {
+    display: none;
+  }
+}
+@media only screen and (max-width: 991px) {
+  .adSec .addCards #unicornImg3 {
+    align-self: flex-start;
+  }
+}
+.adSec .addCards #unicornImg3 .cardImg {
+  position: absolute;
+  right: 0;
+  top: -100px;
+}
+@media only screen and (max-width: 991px) {
+  .adSec .addCards #unicornImg3 .cardImg {
+    display: none;
+  }
+}
+
+.newSec {
+  padding: 70px 20px;
+}
+.newSec .container .newSecInfoImg {
+  display: flex;
+  width: 100%;
+  overflow-x: hidden;
+  gap: 20px;
+}
+@media only screen and (max-width: 991px) {
+  .newSec .container .newSecInfoImg {
+    flex-direction: column;
+  }
+}
+.newSec .container .newSecInfoImg .newLeft .newInfo {
+  font-family: Samsung Sharp Sans;
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 70px;
+  text-align: left;
+  background: rgb(204, 226, 255);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media only screen and (max-width: 991px) {
+  .newSec .container .newSecInfoImg .newLeft .newInfo {
+    font-size: 35px;
+    text-align: center;
+    padding-bottom: 30px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .newSec .container .newSecInfoImg .newLeft .newInfo {
+    line-height: 50px;
+  }
+}
+.newSec .container .newSecInfoImg .newRight {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+.newSec .container .newSecInfoImg .newRight .newsCard {
+  width: 295px;
+  height: 185px;
+  padding: 30px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.newSec .container .newSecInfoImg .newRight .newsCard .newsCardText {
+  font-family: Samsung Sharp Sans;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 29px;
+  text-align: left;
+  color: white;
+}
+.newSec .container .newSecInfoImg .newRight .newsCard .newsCardNumer {
+  font-family: Samsung Sharp Sans;
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 63px;
+  text-align: left;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.newSec .container .newSecInfoImg .newRight .newsTopCards {
+  display: flex;
+  gap: 20px;
+}
+@media only screen and (max-width: 767px) {
+  .newSec .container .newSecInfoImg .newRight .newsTopCards {
+    flex-direction: column;
+  }
+}
+.newSec .container .newSecInfoImg .newRight .newsTopCards .card1 {
+  border-radius: 16px 36px 16px 36px;
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+}
+.newSec .container .newSecInfoImg .newRight .newsTopCards .card1:hover {
+  background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+}
+.newSec .container .newSecInfoImg .newRight .newsTopCards .card2 {
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+  border-radius: 36px 16px 36px 16px;
+}
+.newSec .container .newSecInfoImg .newRight .newsTopCards .card2:hover {
+  background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+}
+.newSec .container .newSecInfoImg .newRight .newsBottomCards {
+  display: flex;
+  gap: 20px;
+}
+@media only screen and (max-width: 767px) {
+  .newSec .container .newSecInfoImg .newRight .newsBottomCards {
+    flex-direction: column;
+  }
+}
+.newSec .container .newSecInfoImg .newRight .newsBottomCards .card4 {
+  border-radius: 16px 36px 16px 36px;
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+}
+.newSec .container .newSecInfoImg .newRight .newsBottomCards .card4:hover {
+  background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+}
+.newSec .container .newSecInfoImg .newRight .newsBottomCards .card3 {
+  border-radius: 36px 16px 36px 16px;
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+}
+.newSec .container .newSecInfoImg .newRight .newsBottomCards .card3:hover {
+  background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+}
+
+.innovationSec {
+  margin: 0 auto;
+  max-width: 1320px;
+  padding: 40px 0;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #a7d3ff 99.42%);
+}
+.innovationSec .container .innovationCardsSec .innovationTitle {
+  font-family: Samsung Sharp Sans;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 71.22px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 30px 0;
+}
+.innovationSec .container .innovationCardsSec #carouselExampleDark .carousel-indicators .sliderBtn {
+  width: 8px !important;
+  height: 8px !important;
+  border-top: 2px !important;
+  border-bottom: 2px !important;
+  border-radius: 50% !important;
+  background: #011f7f;
+}
+.innovationSec .container .innovationCardsSec #carouselExampleDark .carousel-inner .carousel-item .imgDiv {
+  margin-bottom: 40px;
+  display: flex !important;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: center;
+}
+@media only screen and (max-width: 991px) {
+  .innovationSec .container .innovationCardsSec #carouselExampleDark .carousel-inner .carousel-item .imgDiv {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 60px;
+  }
+}
+.innovationSec .container .innovationCardsSec #carouselExampleDark .carousel-inner .carousel-item .imgDiv img {
+  width: 50% !important;
+  height: 370px;
+  border-radius: 30px;
+  border: 1px solid whitesmoke;
+}
+@media only screen and (max-width: 991px) {
+  .innovationSec .container .innovationCardsSec #carouselExampleDark .carousel-inner .carousel-item .imgDiv img {
+    width: 100% !important;
+  }
+}
+.innovationSec .container .innovationCardsSec #carouselExampleDark .carousel-inner .carousel-item .imgDiv .caruselBody {
+  width: 50%;
+}
+@media only screen and (max-width: 991px) {
+  .innovationSec .container .innovationCardsSec #carouselExampleDark .carousel-inner .carousel-item .imgDiv .caruselBody {
+    width: 100%;
+  }
+}
+.innovationSec .container .innovationCardsSec #carouselExampleDark .carousel-inner .carousel-item .imgDiv .caruselBody .titleSec {
+  font-family: Samsung Sharp Sans;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 50px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.innovationSec .container .innovationCardsSec #carouselExampleDark .carousel-inner .carousel-item .imgDiv .caruselBody .bodySec {
+  font-family: Samsung Sharp Sans;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 36px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  background: linear-gradient(106.64deg, #11204b -2.15%, #133c8a 95.9%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding-bottom: 30px;
+}
+
+footer {
+  margin: 0 auto;
+  max-width: 1320px;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+footer .container .foorterSec {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 30px 0;
+}
+footer .container .foorterSec .navIcon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+}
+@media only screen and (max-width: 767px) {
+  footer .container .foorterSec .navIcon {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+}
+footer .container .foorterSec .navIcon .footerNav .footerUl {
+  display: flex;
+  gap: 30px;
+}
+@media only screen and (max-width: 767px) {
+  footer .container .foorterSec .navIcon .footerNav .footerUl {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+footer .container .foorterSec .navIcon .footerNav .footerUl li a {
+  text-decoration: none;
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 22.64px;
+  letter-spacing: -0.02em;
+}
+@media only screen and (max-width: 991px) {
+  footer .container .foorterSec .navIcon .footerNav .footerUl li a {
+    font-size: 13px;
+  }
+}
+footer .container .foorterSec .navIcon .icons .iconsUl {
+  display: flex;
+  gap: 30px;
+}
+footer .container .foorterSec .copyRights .footerTitle {
+  color: white;
+  background: rgb(176, 176, 176);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: Samsung Sharp Sans;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17.61px;
+  letter-spacing: -0.02em;
+}
+
+#about {
+  background-color: #020C2A;
+}
+#about .aboutSec .homeHeader {
+  padding: 8px 0;
+}
+#about .aboutSec .homeHeader .container .btn {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  #about .aboutSec .homeHeader .container .btn {
+    display: block;
+  }
+}
+#about .aboutSec .homeHeader .container .offcanvas {
+  background-color: #020C2A;
+  height: 280px;
+}
+#about .aboutSec .homeHeader .container .offcanvas .offcanvas-header {
+  background-color: #020C2A;
+}
+#about .aboutSec .homeHeader .container .offcanvas .offcanvas-body {
+  background-color: #020C2A;
+  font-family: Samsung Sharp Sans;
+  padding: 20px 60px;
+}
+#about .aboutSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul {
+  display: flex;
+  flex-direction: column;
+}
+#about .aboutSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li {
+  padding: 5px 0;
+}
+#about .aboutSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#about .aboutSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#about .aboutSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul .canvasLi {
+  border-bottom: 0.5px solid gray;
+}
+#about .aboutSec .homeHeader .container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#about .aboutSec .homeHeader .container .header .headerNav ul {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+#about .aboutSec .homeHeader .container .header .headerNav ul li a {
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#about .aboutSec .homeHeader .container .header .headerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#about .aboutSec .homeHeader .container .header .headerNav ul li .homePageLink::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 6px;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  position: relative;
+  top: 6px;
+  left: 52.89px;
+  gap: 0px;
+  opacity: 0px;
+  border-radius: 50%;
+}
+@media only screen and (max-width: 991px) {
+  #about .aboutSec .homeHeader .container .header {
+    display: none;
+  }
+}
+#about .aboutSec .aboutHero {
+  padding-bottom: 30px;
+}
+#about .aboutSec .aboutHero .container .aboutSec .heroTitleElement {
+  position: relative;
+}
+#about .aboutSec .aboutHero .container .aboutSec .heroTitleElement .heroTitle {
+  position: absolute;
+  padding-bottom: 10px;
+  font-family: Samsung Sharp Sans;
+  font-size: 35px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  left: 75%;
+  top: 20px;
+  z-index: 3;
+  background: var(--Color-back-grid, rgb(204, 226, 255));
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media only screen and (max-width: 1200px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroTitleElement .heroTitle {
+    font-size: 30px;
+    left: 700px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroTitleElement .heroTitle {
+    font-size: 20px;
+    left: 530px;
+    top: 10px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroTitleElement .heroTitle {
+    font-size: 15px;
+    left: 390px;
+  }
+}
+@media only screen and (max-width: 531px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroTitleElement .heroTitle {
+    left: 75%;
+  }
+}
+@media only screen and (max-width: 471px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroTitleElement .heroTitle {
+    left: 75%;
+    font-size: 13px;
+  }
+}
+@media only screen and (max-width: 412px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroTitleElement .heroTitle {
+    font-size: 10px;
+    font-weight: 400;
+  }
+}
+@media only screen and (max-width: 412px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroTitleElement .heroTitle {
+    font-size: 8px;
+    font-weight: 300;
+  }
+}
+#about .aboutSec .aboutHero .container .aboutSec .heroImg {
+  position: relative;
+}
+#about .aboutSec .aboutHero .container .aboutSec .heroImg .mainImg {
+  width: 100%;
+}
+#about .aboutSec .aboutHero .container .aboutSec .heroImg .heroBody {
+  position: absolute;
+  bottom: 50px;
+  left: 50px;
+  font-family: Samsung Sharp Sans;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 48px;
+  letter-spacing: 0.01em;
+  background: rgb(255, 255, 255);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media only screen and (max-width: 1200px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroImg .heroBody {
+    font-size: 28px;
+    line-height: 38px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroImg .heroBody {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroImg .heroBody {
+    font-size: 15px;
+    line-height: 18px;
+    bottom: 20px;
+    left: 20px;
+  }
+}
+@media only screen and (max-width: 412px) {
+  #about .aboutSec .aboutHero .container .aboutSec .heroImg .heroBody {
+    font-size: 13px;
+    line-height: 15px;
+    font-weight: 400;
+  }
+}
+#about .aboutSec .aboutInfoSec {
+  margin: 0 auto;
+  max-width: 1320px;
+  padding: 30px 0;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #a7d3ff 99.42%);
+}
+#about .aboutSec .aboutInfoSec .container .aboutInfo .infoTitle {
+  font-family: Samsung Sharp Sans;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 36px;
+  letter-spacing: 0.01em;
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#about .aboutSec .aboutCardSec {
+  margin: 0 auto;
+  max-width: 1320px;
+  padding: 50px 0;
+  background: linear-gradient(91.36deg, #a7d3ff 0.47%, #ffffff 99.42%);
+}
+#about .aboutSec .aboutCardSec .container .aboutCards {
+  display: flex;
+  justify-content: space-between;
+}
+@media only screen and (max-width: 1200px) {
+  #about .aboutSec .aboutCardSec .container .aboutCards {
+    gap: 30px;
+  }
+}
+@media only screen and (max-width: 991px) {
+  #about .aboutSec .aboutCardSec .container .aboutCards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+#about .aboutSec .aboutCardSec .container .aboutCards .card1 {
+  top: 32px;
+  left: 43px;
+  height: 350px;
+  width: 360px;
+  padding: 30px;
+  border-radius: 36px;
+  border: 1px solid white;
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+  border: 12px solid #bcdbfc;
+  box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+@media only screen and (max-width: 1200px) {
+  #about .aboutSec .aboutCardSec .container .aboutCards .card1 {
+    width: 400px !important;
+    height: 420px;
+  }
+}
+#about .aboutSec .aboutCardSec .container .aboutCards .card1 .cardTitle {
+  font-family: Samsung Sharp Sans;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 35.22px;
+  background: linear-gradient(91.36deg, #a7d3ff 0.47%, #ffffff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#about .aboutSec .aboutCardSec .container .aboutCards .card1 .cardBody {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  font-family: Samsung Sharp Sans;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 22px;
+  background: linear-gradient(91.36deg, #a7d3ff 0.47%, #ffffff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#about .aboutSec .futureSec {
+  margin: 0 auto;
+  max-width: 1320px;
+  padding: 50px 0;
+  background: linear-gradient(91.36deg, #a7d3ff 0.47%, #ffffff 99.42%);
+}
+#about .aboutSec .futureSec .container .futureMainSec {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+#about .aboutSec .futureSec .container .futureMainSec .titleFuture {
+  padding: 10px;
+  font-family: Samsung Sharp Sans;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(102.21deg, #11204b 14.86%, #133c8a 96.37%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#about .aboutSec .futureSec .container .futureMainSec .futureBody {
+  font-family: Samsung Sharp Sans;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 36px;
+  letter-spacing: -0.02em;
+  background: linear-gradient(106.64deg, #11204b -2.15%, #133c8a 95.9%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#about .aboutSec .futureSec .container .futureMainSec .futureImg img {
+  border-radius: 30px;
+}
+
+#productMain {
+  background-color: #020C2A;
+  padding: 0 30px;
+}
+#productMain .productSecMain .homeHeader {
+  padding: 8px 0;
+}
+#productMain .productSecMain .homeHeader .container .btn {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  #productMain .productSecMain .homeHeader .container .btn {
+    display: block;
+  }
+}
+#productMain .productSecMain .homeHeader .container .offcanvas {
+  background-color: #020C2A;
+  height: 280px;
+}
+#productMain .productSecMain .homeHeader .container .offcanvas .offcanvas-header {
+  background-color: #020C2A;
+}
+#productMain .productSecMain .homeHeader .container .offcanvas .offcanvas-body {
+  background-color: #020C2A;
+  font-family: Samsung Sharp Sans;
+  padding: 20px 60px;
+}
+#productMain .productSecMain .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul {
+  display: flex;
+  flex-direction: column;
+}
+#productMain .productSecMain .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li {
+  padding: 5px 0;
+}
+#productMain .productSecMain .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#productMain .productSecMain .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#productMain .productSecMain .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul .canvasLi {
+  border-bottom: 0.5px solid gray;
+}
+#productMain .productSecMain .homeHeader .container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#productMain .productSecMain .homeHeader .container .header .headerNav ul {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+#productMain .productSecMain .homeHeader .container .header .headerNav ul li a {
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#productMain .productSecMain .homeHeader .container .header .headerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#productMain .productSecMain .homeHeader .container .header .headerNav ul li .homePageLink::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 6px;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  position: relative;
+  top: 6px;
+  left: 42px;
+  gap: 0px;
+  opacity: 0px;
+  border-radius: 50%;
+}
+@media only screen and (max-width: 991px) {
+  #productMain .productSecMain .homeHeader .container .header {
+    display: none;
+  }
+}
+#productMain .productSecMain .productHeroMain {
+  padding: 20px 0;
+}
+#productMain .productSecMain .productHeroMain .container .productMain .productTitle {
+  padding-bottom: 30px;
+  font-family: Samsung Sharp Sans;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row {
+  align-items: center;
+}
+#productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row .col-lg-4 .productCard .cardImg {
+  position: relative;
+  overflow: hidden;
+}
+#productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row .col-lg-4 .productCard .cardImg .mainImg {
+  width: 355px !important;
+  height: 255px !important;
+}
+@media only screen and (max-width: 767px) {
+  #productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row .col-lg-4 .productCard .cardImg .mainImg {
+    width: 100% !important;
+  }
+}
+@media only screen and (max-width: 491px) {
+  #productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row .col-lg-4 .productCard .cardImg .mainImg {
+    height: 200px !important;
+    width: 100% !important;
+  }
+}
+@media only screen and (max-width: 391px) {
+  #productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row .col-lg-4 .productCard .cardImg .mainImg {
+    height: 150px !important;
+    width: 100% !important;
+  }
+}
+#productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row .col-lg-4 .productCard .cardImg .cardTitle {
+  position: absolute;
+  padding: 30px 15px;
+  width: 100%;
+  bottom: 4px;
+  font-family: Samsung Sharp Sans;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: white;
+  display: none;
+  text-align: center;
+  background-color: rgba(35, 76, 200, 0.7647058824);
+}
+#productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row .col-lg-4 .productCard .cardImg .cardTitle .titleLink {
+  text-decoration: none;
+  color: white;
+}
+@media only screen and (max-width: 991px) {
+  #productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row .col-lg-4 .productCard .cardImg .cardTitle {
+    display: block;
+  }
+}
+#productMain .productSecMain .productHeroMain .container .productMain .productCardsMain .row .col-lg-4 .productCard .cardImg:hover .cardTitle {
+  display: block;
+}
+
+#advertising {
+  background-color: #020C2A;
+}
+#advertising .advertisingSec .homeHeader {
+  padding: 8px 0;
+}
+#advertising .advertisingSec .homeHeader .container .btn {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  #advertising .advertisingSec .homeHeader .container .btn {
+    display: block;
+  }
+}
+#advertising .advertisingSec .homeHeader .container .offcanvas {
+  background-color: #020C2A;
+  height: 280px;
+}
+#advertising .advertisingSec .homeHeader .container .offcanvas .offcanvas-header {
+  background-color: #020C2A;
+}
+#advertising .advertisingSec .homeHeader .container .offcanvas .offcanvas-body {
+  background-color: #020C2A;
+  font-family: Samsung Sharp Sans;
+  padding: 20px 60px;
+}
+#advertising .advertisingSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul {
+  display: flex;
+  flex-direction: column;
+}
+#advertising .advertisingSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li {
+  padding: 5px 0;
+}
+#advertising .advertisingSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#advertising .advertisingSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#advertising .advertisingSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul .canvasLi {
+  border-bottom: 0.5px solid gray;
+}
+#advertising .advertisingSec .homeHeader .container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#advertising .advertisingSec .homeHeader .container .header .headerNav ul {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+#advertising .advertisingSec .homeHeader .container .header .headerNav ul li a {
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#advertising .advertisingSec .homeHeader .container .header .headerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#advertising .advertisingSec .homeHeader .container .header .headerNav ul li .homePageLink::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 6px;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  position: relative;
+  top: 6px;
+  left: 30px;
+  gap: 0px;
+  opacity: 0px;
+  border-radius: 50%;
+}
+@media only screen and (max-width: 991px) {
+  #advertising .advertisingSec .homeHeader .container .header {
+    display: none;
+  }
+}
+#advertising .advertisingSec .advertisingSecMain .container .advertisingMain .adTitle {
+  padding: 30px 0;
+  font-family: Samsung Sharp Sans;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd {
+  display: flex;
+}
+@media only screen and (max-width: 991px) {
+  #advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row {
+    flex-direction: column;
+  }
+}
+#advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 {
+  width: 50% !important;
+  margin-bottom: 60px;
+  display: flex;
+  flex-wrap: wrap;
+}
+#advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg {
+  position: relative;
+}
+#advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg:hover {
+  cursor: pointer;
+}
+#advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg img {
+  border-radius: 32px;
+  width: 480px !important;
+  height: 267px !important;
+}
+@media only screen and (max-width: 501px) {
+  #advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg img {
+    width: 400px !important;
+    height: 200px !important;
+  }
+}
+@media only screen and (max-width: 427px) {
+  #advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg img {
+    width: 350px !important;
+    height: 170px !important;
+  }
+}
+#advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg .blur {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  border-radius: 0 0 32px 32px;
+}
+#advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg .cardBody {
+  position: absolute;
+  width: 80%;
+  font-family: Samsung Sharp Sans;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: 0.02em;
+  color: white;
+  padding: 0 30px;
+  bottom: 10%;
+  transition: all 1s ease-in-out;
+}
+@media only screen and (max-width: 501px) {
+  #advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg .cardBody {
+    line-height: 15px;
+    font-size: 13px;
+  }
+}
+#advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg .cardTitle {
+  position: absolute;
+  width: 90%;
+  font-family: Samsung Sharp Sans;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: white;
+  margin-bottom: 15px;
+  padding: 0 30px;
+  bottom: 35%;
+  left: 0;
+  text-decoration: none;
+}
+@media only screen and (max-width: 501px) {
+  #advertising .advertisingSec .advertisingSecMain .container .advertisingMain .salesAd .row .col-lg-6 .salesCard .salesImg .cardTitle {
+    bottom: 40%;
+    font-weight: 600;
+    font-size: 20px;
+  }
+}
+
+#adDetail {
+  background-color: #020C2A;
+}
+#adDetail .adDetailSec .homeHeader {
+  padding: 8px 0;
+}
+#adDetail .adDetailSec .homeHeader .container .btn {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  #adDetail .adDetailSec .homeHeader .container .btn {
+    display: block;
+  }
+}
+#adDetail .adDetailSec .homeHeader .container .offcanvas {
+  background-color: #020C2A;
+  height: 280px;
+}
+#adDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-header {
+  background-color: #020C2A;
+}
+#adDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body {
+  background-color: #020C2A;
+  font-family: Samsung Sharp Sans;
+  padding: 20px 60px;
+}
+#adDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul {
+  display: flex;
+  flex-direction: column;
+}
+#adDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li {
+  padding: 5px 0;
+}
+#adDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#adDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#adDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul .canvasLi {
+  border-bottom: 0.5px solid gray;
+}
+#adDetail .adDetailSec .homeHeader .container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#adDetail .adDetailSec .homeHeader .container .header .headerNav ul {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+#adDetail .adDetailSec .homeHeader .container .header .headerNav ul li a {
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#adDetail .adDetailSec .homeHeader .container .header .headerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#adDetail .adDetailSec .homeHeader .container .header .headerNav ul li .homePageLink::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 6px;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  position: relative;
+  top: 6px;
+  left: 30px;
+  gap: 0px;
+  opacity: 0px;
+  border-radius: 50%;
+}
+@media only screen and (max-width: 991px) {
+  #adDetail .adDetailSec .homeHeader .container .header {
+    display: none;
+  }
+}
+#adDetail .adDetailSec .detailSec .container .detail .titleButton {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 0;
+}
+#adDetail .adDetailSec .detailSec .container .detail .titleButton .btn i {
+  font-size: 30px;
+}
+#adDetail .adDetailSec .detailSec .container .detail .titleButton .adTitle {
+  font-family: Samsung Sharp Sans;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#adDetail .adDetailSec .detailSec .container .detail .imgCardBody {
+  margin-top: 10px;
+  display: flex;
+  gap: 35px;
+}
+@media only screen and (max-width: 991px) {
+  #adDetail .adDetailSec .detailSec .container .detail .imgCardBody {
+    flex-direction: column;
+  }
+}
+#adDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailImg {
+  width: 100%;
+  margin-bottom: 30px;
+}
+#adDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailImg img {
+  border-radius: 30px;
+  width: 100%;
+  height: 450px;
+}
+#adDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailCard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+#adDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailCard .cardTitle {
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 37.74px;
+}
+#adDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailCard .cardBody {
+  font-family: Samsung Sharp Sans;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 25.16px;
+  letter-spacing: -0.02em;
+  color: white;
+}
+#adDetail .adDetailSec .detailSec .container .detail .cardAddDate {
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+}
+
+#news {
+  background-color: #020C2A;
+}
+#news .newsMainSec .homeHeader {
+  padding: 8px 0;
+}
+#news .newsMainSec .homeHeader .container .btn {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  #news .newsMainSec .homeHeader .container .btn {
+    display: block;
+  }
+}
+#news .newsMainSec .homeHeader .container .offcanvas {
+  background-color: #020C2A;
+  height: 280px;
+}
+#news .newsMainSec .homeHeader .container .offcanvas .offcanvas-header {
+  background-color: #020C2A;
+}
+#news .newsMainSec .homeHeader .container .offcanvas .offcanvas-body {
+  background-color: #020C2A;
+  font-family: Samsung Sharp Sans;
+  padding: 20px 60px;
+}
+#news .newsMainSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul {
+  display: flex;
+  flex-direction: column;
+}
+#news .newsMainSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li {
+  padding: 5px 0;
+}
+#news .newsMainSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#news .newsMainSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#news .newsMainSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul .canvasLi {
+  border-bottom: 0.5px solid gray;
+}
+#news .newsMainSec .homeHeader .container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#news .newsMainSec .homeHeader .container .header .headerNav ul {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+#news .newsMainSec .homeHeader .container .header .headerNav ul li a {
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#news .newsMainSec .homeHeader .container .header .headerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#news .newsMainSec .homeHeader .container .header .headerNav ul li .homePageLink::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 6px;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  position: relative;
+  top: 6px;
+  left: 40px;
+  gap: 0px;
+  opacity: 0px;
+  border-radius: 50%;
+}
+@media only screen and (max-width: 991px) {
+  #news .newsMainSec .homeHeader .container .header {
+    display: none;
+  }
+}
+#news .newsMainSec .newsHero .container .newsMainHero .titleBtn .newsTitle {
+  padding: 30px 0;
+  font-family: Samsung Sharp Sans;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard {
+  height: 380px;
+}
+#news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+#news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg .newsCardImg {
+  height: 338px;
+  width: 370px;
+  border-radius: 36px;
+  transition: all 0.3s ease-in-out;
+}
+@media only screen and (max-width: 991px) {
+  #news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg .newsCardImg {
+    width: 100%;
+  }
+}
+#news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg .blur {
+  position: absolute;
+  width: 100%;
+  bottom: -1px;
+  left: 0;
+  border-radius: 0 0 32px 32px;
+}
+#news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg .cardBody {
+  position: absolute;
+  color: white;
+  margin: 0 10px;
+  display: none;
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20.13px;
+  letter-spacing: 0.02em;
+  text-align: left;
+  transition: all 0.3s;
+  left: 0;
+}
+#news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg:hover .newsCardImg {
+  height: 360px;
+  transition: all 0.3s ease-in-out;
+}
+@media only screen and (max-width: 991px) {
+  #news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg:hover .newsCardImg {
+    height: 338px;
+  }
+}
+#news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg:hover .cardBody {
+  display: block;
+  bottom: 10%;
+}
+@media only screen and (max-width: 991px) {
+  #news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg:hover .cardBody {
+    display: none;
+  }
+}
+#news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg .cardTitle {
+  position: absolute;
+  bottom: 10%;
+  left: 0;
+  margin: 0 10px;
+  text-align: center;
+  line-height: 28px;
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 20px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+#news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg:hover .cardTitle {
+  display: block;
+  bottom: 35%;
+}
+@media only screen and (max-width: 991px) {
+  #news .newsMainSec .newsHero .container .newsMainHero .newsCards .row .col-lg-4 .newsCard .cardImg:hover .cardTitle {
+    bottom: 10%;
+  }
+}
+
+#newsDetail {
+  background-color: #020C2A;
+}
+#newsDetail .newsDetailSec .homeHeader {
+  padding: 8px 0;
+}
+#newsDetail .newsDetailSec .homeHeader .container .btn {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  #newsDetail .newsDetailSec .homeHeader .container .btn {
+    display: block;
+  }
+}
+#newsDetail .newsDetailSec .homeHeader .container .offcanvas {
+  background-color: #020C2A;
+  height: 280px;
+}
+#newsDetail .newsDetailSec .homeHeader .container .offcanvas .offcanvas-header {
+  background-color: #020C2A;
+}
+#newsDetail .newsDetailSec .homeHeader .container .offcanvas .offcanvas-body {
+  background-color: #020C2A;
+  font-family: Samsung Sharp Sans;
+  padding: 20px 60px;
+}
+#newsDetail .newsDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul {
+  display: flex;
+  flex-direction: column;
+}
+#newsDetail .newsDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li {
+  padding: 5px 0;
+}
+#newsDetail .newsDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#newsDetail .newsDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#newsDetail .newsDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul .canvasLi {
+  border-bottom: 0.5px solid gray;
+}
+#newsDetail .newsDetailSec .homeHeader .container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#newsDetail .newsDetailSec .homeHeader .container .header .headerNav ul {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+#newsDetail .newsDetailSec .homeHeader .container .header .headerNav ul li a {
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#newsDetail .newsDetailSec .homeHeader .container .header .headerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#newsDetail .newsDetailSec .homeHeader .container .header .headerNav ul li .homePageLink::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 6px;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  position: relative;
+  top: 6px;
+  left: 40px;
+  gap: 0px;
+  opacity: 0px;
+  border-radius: 50%;
+}
+@media only screen and (max-width: 991px) {
+  #newsDetail .newsDetailSec .homeHeader .container .header {
+    display: none;
+  }
+}
+#newsDetail .newsDetailSec .newsHero .container .newsMainHero .titleBtn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 0;
+}
+#newsDetail .newsDetailSec .newsHero .container .newsMainHero .titleBtn .btn i {
+  font-size: 30px;
+}
+#newsDetail .newsDetailSec .newsHero .container .newsMainHero .titleBtn .newsTitle {
+  font-family: Samsung Sharp Sans;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#newsDetail .newsDetailSec .newsHero .container .newsMainHero .newsDetailCard {
+  display: flex;
+  gap: 30px;
+  margin-top: 25px;
+}
+@media only screen and (max-width: 991px) {
+  #newsDetail .newsDetailSec .newsHero .container .newsMainHero .newsDetailCard {
+    flex-direction: column;
+  }
+}
+#newsDetail .newsDetailSec .newsHero .container .newsMainHero .newsDetailCard .detailImg {
+  height: 450px;
+  width: 100%;
+  border-radius: 36px;
+  border: 1px solid white;
+}
+@media only screen and (max-width: 991px) {
+  #newsDetail .newsDetailSec .newsHero .container .newsMainHero .newsDetailCard .detailImg {
+    width: 100%;
+  }
+}
+#newsDetail .newsDetailSec .newsHero .container .newsMainHero .newsDetailCard .titleAndBody {
+  width: 100%;
+}
+#newsDetail .newsDetailSec .newsHero .container .newsMainHero .newsDetailCard .titleAndBody .detailCardTitle {
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: left;
+  margin-bottom: 20px;
+  line-height: 35px;
+}
+#newsDetail .newsDetailSec .newsHero .container .newsMainHero .newsDetailCard .titleAndBody .detailCardBody {
+  font-family: Samsung Sharp Sans;
+  font-size: 18px;
+  font-weight: 200;
+  line-height: 28px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  color: white;
+}
+
+#contactMain {
+  background-color: #020C2A;
+}
+#contactMain .contactSec .homeHeader {
+  padding: 8px 0;
+}
+#contactMain .contactSec .homeHeader .container .btn {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  #contactMain .contactSec .homeHeader .container .btn {
+    display: block;
+  }
+}
+#contactMain .contactSec .homeHeader .container .offcanvas {
+  background-color: #020C2A;
+  height: 280px;
+}
+#contactMain .contactSec .homeHeader .container .offcanvas .offcanvas-header {
+  background-color: #020C2A;
+}
+#contactMain .contactSec .homeHeader .container .offcanvas .offcanvas-body {
+  background-color: #020C2A;
+  font-family: Samsung Sharp Sans;
+  padding: 20px 60px;
+}
+#contactMain .contactSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul {
+  display: flex;
+  flex-direction: column;
+}
+#contactMain .contactSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li {
+  padding: 5px 0;
+}
+#contactMain .contactSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#contactMain .contactSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#contactMain .contactSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul .canvasLi {
+  border-bottom: 0.5px solid gray;
+}
+#contactMain .contactSec .homeHeader .container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#contactMain .contactSec .homeHeader .container .header .headerNav ul {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+#contactMain .contactSec .homeHeader .container .header .headerNav ul li a {
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#contactMain .contactSec .homeHeader .container .header .headerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#contactMain .contactSec .homeHeader .container .header .headerNav ul li .homePageLink::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 6px;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  position: relative;
+  top: 6px;
+  left: 28px;
+  gap: 0px;
+  opacity: 0px;
+  border-radius: 50%;
+}
+@media only screen and (max-width: 991px) {
+  #contactMain .contactSec .homeHeader .container .header {
+    display: none;
+  }
+}
+#contactMain .contactSec .contactMap {
+  margin-bottom: 60px;
+}
+#contactMain .contactSec .contactMap .container .mapSec .map iframe {
+  border-radius: 30px;
+  margin-top: 20px;
+}
+#contactMain .contactSec #contactBody {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #a7d3ff 99.42%);
+}
+#contactMain .contactSec #contactBody .container .contactInfoCards {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  align-items: center;
+}
+@media only screen and (max-width: 991px) {
+  #contactMain .contactSec #contactBody .container .contactInfoCards {
+    flex-direction: column;
+  }
+}
+#contactMain .contactSec #contactBody .container .contactInfoCards .cardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 20px;
+  -webkit-backdrop-filter: blur(1.6000000238px);
+          backdrop-filter: blur(1.6000000238px);
+  box-shadow: -1px 1px 10px 0px rgb(48, 109, 243);
+  width: 350px;
+  height: 183px;
+  border-radius: 36px;
+  background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+}
+#contactMain .contactSec #contactBody .container .contactInfoCards .iconTitle {
+  display: flex;
+  align-items: center;
+  padding-top: 20px;
+}
+#contactMain .contactSec #contactBody .container .contactInfoCards .iconTitle .infoImg {
+  width: 15%;
+}
+#contactMain .contactSec #contactBody .container .contactInfoCards .iconTitle .telefonImg {
+  width: 20%;
+}
+#contactMain .contactSec #contactBody .container .contactInfoCards .iconTitle .infoTitile {
+  font-family: Samsung Sharp Sans;
+  font-size: 30px;
+  font-weight: 700;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#contactMain .contactSec #contactBody .container .contactInfoCards .telefonIconTitle {
+  padding-top: 13px;
+}
+#contactMain .contactSec #contactBody .container .contactInfoCards .infoBody {
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 25.2px;
+  padding-left: 15px;
+}
+
+#productDetail {
+  background-color: #020C2A;
+}
+#productDetail .adDetailSec .homeHeader {
+  padding: 8px 0;
+}
+#productDetail .adDetailSec .homeHeader .container .btn {
+  display: none;
+}
+@media only screen and (max-width: 991px) {
+  #productDetail .adDetailSec .homeHeader .container .btn {
+    display: block;
+  }
+}
+#productDetail .adDetailSec .homeHeader .container .offcanvas {
+  background-color: #020C2A;
+  height: 280px;
+}
+#productDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-header {
+  background-color: #020C2A;
+}
+#productDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body {
+  background-color: #020C2A;
+  font-family: Samsung Sharp Sans;
+  padding: 20px 60px;
+}
+#productDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul {
+  display: flex;
+  flex-direction: column;
+}
+#productDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li {
+  padding: 5px 0;
+}
+#productDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#productDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#productDetail .adDetailSec .homeHeader .container .offcanvas .offcanvas-body .burgerNav ul .canvasLi {
+  border-bottom: 0.5px solid gray;
+}
+#productDetail .adDetailSec .homeHeader .container .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#productDetail .adDetailSec .homeHeader .container .header .headerNav ul {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+#productDetail .adDetailSec .homeHeader .container .header .headerNav ul li a {
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 20.13px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  color: #cccccc;
+}
+#productDetail .adDetailSec .homeHeader .container .header .headerNav ul li .homePageLink {
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22.64px;
+  letter-spacing: 0.04em;
+}
+#productDetail .adDetailSec .homeHeader .container .header .headerNav ul li .homePageLink::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 6px;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  position: relative;
+  top: 6px;
+  left: 42px;
+  gap: 0px;
+  opacity: 0px;
+  border-radius: 50%;
+}
+@media only screen and (max-width: 991px) {
+  #productDetail .adDetailSec .homeHeader .container .header {
+    display: none;
+  }
+}
+#productDetail .adDetailSec .detailSec .container .detail .titleButton {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 0;
+}
+#productDetail .adDetailSec .detailSec .container .detail .titleButton .btn i {
+  font-size: 30px;
+}
+#productDetail .adDetailSec .detailSec .container .detail .titleButton .adTitle {
+  font-family: Samsung Sharp Sans;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(91.36deg, #ffffff 0.47%, #90a5ff 99.42%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#productDetail .adDetailSec .detailSec .container .detail .imgCardBody {
+  margin-top: 10px;
+  display: flex;
+  gap: 35px;
+}
+@media only screen and (max-width: 991px) {
+  #productDetail .adDetailSec .detailSec .container .detail .imgCardBody {
+    flex-direction: column;
+  }
+}
+#productDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailImg {
+  width: 100%;
+  margin-bottom: 30px;
+}
+#productDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailImg img {
+  border-radius: 30px;
+  width: 100%;
+  height: 450px;
+}
+#productDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailCard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+#productDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailCard .cardTitle {
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 37.74px;
+}
+#productDetail .adDetailSec .detailSec .container .detail .imgCardBody .detailCard .cardBody {
+  font-family: Samsung Sharp Sans;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 25.16px;
+  letter-spacing: -0.02em;
+  color: white;
+}
+#productDetail .adDetailSec .detailSec .container .detail .cardAddDate {
+  color: white;
+  font-family: Samsung Sharp Sans;
+  font-size: 16px;
+}/*# sourceMappingURL=main.css.map */

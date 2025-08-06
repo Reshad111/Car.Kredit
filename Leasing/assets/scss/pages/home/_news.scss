@@ -1,0 +1,132 @@
+.newSec {
+  padding: 70px 20px;
+  .container {
+    .newSecInfoImg {
+      display: flex;
+      width: 100%;
+      overflow-x: hidden;
+      gap: 20px;
+      @media only screen and (max-width: 991px) {
+        flex-direction: column;
+      }
+      .newLeft {
+        .newInfo {
+          font-family: $primaryFont;
+          font-size: 50px;
+          font-weight: 600;
+          line-height: 70px;
+          text-align: left;
+          background: rgba(204, 226, 255, 1);
+          background-clip: text;
+          -webkit-text-fill-color: transparent;
+          @media only screen and (max-width: 991px) {
+            font-size: 35px;
+            text-align: center;
+            padding-bottom: 30px;
+          }
+          @media only screen and (max-width: 767px) {
+            line-height: 50px;
+          }
+        }
+      }
+      .newRight {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+        .newsCard {
+          width: 295px;
+          height: 185px;
+          padding: 30px 50px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+
+          .newsCardText {
+            font-family: $primaryFont;
+            font-size: 23px;
+            font-weight: 700;
+            line-height: 29px;
+            text-align: left;
+            color: white;
+          }
+          .newsCardNumer {
+            font-family: $primaryFont;
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 63px;
+            text-align: left;
+            background: linear-gradient(
+              91.36deg,
+              #ffffff 0.47%,
+              #90a5ff 99.42%
+            );
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+          }
+        }
+
+        .newsTopCards {
+          display: flex;
+          gap: 20px;
+          @media only screen and (max-width: 767px) {
+            flex-direction: column;
+          }
+          .card1 {
+            border-radius: 16px 36px 16px 36px;
+            background: linear-gradient(
+              102.21deg,
+              #11204b 14.86%,
+              #133c8a 96.37%
+            );
+            &:hover {
+              background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+            }
+          }
+          .card2 {
+            background: linear-gradient(
+              102.21deg,
+              #11204b 14.86%,
+              #133c8a 96.37%
+            );
+            border-radius: 36px 16px 36px 16px;
+            &:hover {
+              background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+            }
+          }
+        }
+        .newsBottomCards {
+          display: flex;
+          gap: 20px;
+          @media only screen and (max-width: 767px) {
+            flex-direction: column;
+          }
+          .card4 {
+            border-radius: 16px 36px 16px 36px;
+            background: linear-gradient(
+              102.21deg,
+              #11204b 14.86%,
+              #133c8a 96.37%
+            );
+            &:hover {
+              background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+            }
+          }
+          .card3 {
+            border-radius: 36px 16px 36px 16px;
+            background: linear-gradient(
+              102.21deg,
+              #11204b 14.86%,
+              #133c8a 96.37%
+            );
+            &:hover {
+              background: linear-gradient(90deg, #0e96ff 0%, #000f6e 100%);
+            }
+          }
+        }
+      }
+    }
+  }
+}

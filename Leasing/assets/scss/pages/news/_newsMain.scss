@@ -1,0 +1,229 @@
+#news {
+  background-color: $bgPrimary;
+  .newsMainSec {
+    .homeHeader {
+      padding: 8px 0;
+      .container {
+        .btn {
+          display: none;
+        }
+
+        @media only screen and (max-width: 991px) {
+          .btn {
+            display: block;
+          }
+        }
+        .offcanvas {
+          background-color: $bgPrimary;
+          height: 280px;
+          .offcanvas-header {
+            background-color: $bgPrimary;
+          }
+          .offcanvas-body {
+            background-color: $bgPrimary;
+            font-family: $primaryFont;
+            padding: 20px 60px;
+
+            .burgerNav {
+              ul {
+                display: flex;
+                flex-direction: column;
+                li {
+                  padding: 5px 0;
+
+                  a {
+                    text-decoration: none;
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 20.13px;
+                    letter-spacing: -0.02em;
+                    text-decoration: none;
+                    color: #cccccc;
+                  }
+                  .homePageLink {
+                    background: linear-gradient(
+                      91.36deg,
+                      #ffffff 0.47%,
+                      #90a5ff 99.42%
+                    );
+                    background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 22.64px;
+                    letter-spacing: 0.04em;
+                  }
+                }
+                .canvasLi {
+                  border-bottom: 0.5px solid gray;
+                }
+              }
+            }
+          }
+        }
+        .header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          .headerNav {
+            ul {
+              width: 100%;
+              display: flex;
+              gap: 30px;
+              li {
+                a {
+                  font-family: $primaryFont;
+                  font-size: 16px;
+                  font-weight: 400;
+                  line-height: 20.13px;
+                  letter-spacing: -0.02em;
+                  text-decoration: none;
+                  color: #cccccc;
+                }
+                .homePageLink {
+                  background: linear-gradient(
+                    91.36deg,
+                    #ffffff 0.47%,
+                    #90a5ff 99.42%
+                  );
+                  background-clip: text;
+                  -webkit-text-fill-color: transparent;
+                  font-size: 18px;
+                  font-weight: 700;
+                  line-height: 22.64px;
+                  letter-spacing: 0.04em;
+                }
+                .homePageLink::after {
+                  content: "";
+                  display: block;
+                  height: 6px;
+                  width: 6px;
+                  background: linear-gradient(
+                    91.36deg,
+                    #ffffff 0.47%,
+                    #90a5ff 99.42%
+                  );
+                  position: relative;
+                  top: 6px;
+                  left: 40px;
+                  gap: 0px;
+                  opacity: 0px;
+                  border-radius: 50%;
+                }
+              }
+            }
+          }
+        }
+        @media only screen and (max-width: 991px) {
+          .header {
+            display: none;
+          }
+        }
+      }
+    }
+    .newsHero {
+      .container {
+        .newsMainHero {
+          .titleBtn {
+            .newsTitle {
+              padding: 30px 0;
+              font-family: $primaryFont;
+              font-size: 38px;
+              font-weight: 700;
+              letter-spacing: -0.02em;
+              background: linear-gradient(
+                91.36deg,
+                #ffffff 0.47%,
+                #90a5ff 99.42%
+              );
+              background-clip: text;
+              -webkit-text-fill-color: transparent;
+            }
+          }
+          .newsCards {
+            .row {
+              .col-lg-4 {
+                .newsCard {
+                  height: 380px;
+                  .cardImg {
+                    display: flex;
+                    justify-content: center;
+                    position: relative;
+                    .newsCardImg {
+                      height: 338px;
+                      width: 370px;
+                      border-radius: 36px;
+                      transition: all 0.3s ease-in-out;
+                      @media only screen and (max-width: 991px) {
+                        width: 100%;
+                      }
+                    }
+                    .blur {
+                      position: absolute;
+                      width: 100%;
+                      bottom: -1px;
+                      left: 0;
+                      border-radius: 0 0 32px 32px;
+                    }
+                    .cardBody {
+                      position: absolute;
+                      color: white;
+                      margin: 0 10px;
+                      display: none;
+                      font-family: $primaryFont;
+                      font-size: 16px;
+                      font-weight: 500;
+                      line-height: 20.13px;
+                      letter-spacing: 0.02em;
+                      text-align: left;
+                      transition: all 0.3s;
+                      left: 0;
+                    }
+                    &:hover .newsCardImg {
+                      height: 360px;
+                      transition: all 0.3s ease-in-out;
+                      @media only screen and (max-width: 991px) {
+                        height: 338px;
+                      }
+                    }
+                    &:hover .cardBody {
+                      display: block;
+                      bottom: 10%;
+                      @media only screen and (max-width: 991px) {
+                        display: none;
+                      }
+                    }
+                    .cardTitle {
+                      position: absolute;
+                      bottom: 10%;
+                      left: 0;
+                      margin: 0 10px;
+                      text-align: center;
+                      line-height: 28px;
+                      color: white;
+                      font-family: $primaryFont;
+                      font-size: 20px;
+                      font-weight: 600;
+                      text-decoration: none;
+                      transition: all 0.3s ease-in-out;
+                      @media only screen and (max-width: 991px) {
+                        // width: 100%;
+                      }
+                    }
+                    &:hover .cardTitle {
+                      display: block;
+                      bottom: 35%;
+                      @media only screen and (max-width: 991px) {
+                        bottom: 10%;
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
